@@ -8,7 +8,7 @@ HubSpot, Airtable, Make, Zapier, Google Sheets, Looker Studio
 
 ## Selected work
 
-**Zero-Touch CRM Hygiene.** Airtable to HubSpot lead sync through Make. Leads are validated in a staging layer, only clean records sync, failed syncs retry automatically, and stuck or stale records are flagged without anyone checking.
+**[Zero-Touch CRM Hygiene](https://github.com/FatimaTush/zero-touch-crm-hygiene)** Airtable to HubSpot lead sync through Make. Leads are validated in a staging layer, only clean records sync, failed syncs are set to retry, and stuck or stale records are flagged for follow-up.
 
 **Tush Textiles KPI Dashboard.** Six months of raw sales data cleaned and rebuilt in Looker Studio. Separates gross, completed and at-risk revenue, so cancelled orders and uncollected payments stop inflating the numbers.
 
