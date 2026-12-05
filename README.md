@@ -4,13 +4,13 @@ I build the CRM, automation and reporting systems that make revenue trackable fo
 
 ## Tools
 
-HubSpot, Airtable, Make, Zapier, Google Sheets, Looker Studio
+HubSpot, Airtable, Make, Zapier, Google Sheets, Data Studio (formerly Looker Studio)
 
 ## Selected work
 
 **[Zero-Touch CRM Hygiene](https://github.com/FatimaTush/zero-touch-crm-hygiene).** Airtable to HubSpot lead sync through Make. Leads are validated in a staging layer, only clean records sync, failed syncs are set to retry, and stuck or stale records are flagged for follow-up.
 
-**Tush Textiles KPI Dashboard.** Six months of raw sales data cleaned and rebuilt in Looker Studio. Separates gross, completed and at-risk revenue, so cancelled orders and uncollected payments stop inflating the numbers.
+**[Tush Textiles KPI Dashboard](https://github.com/FatimaTush/textiles-kpi-dashboard).** Six months of raw sales data cleaned and rebuilt in Data Studio (formerly Looker Studio). Separates gross, completed and at-risk revenue, so cancelled orders and uncollected payments are visible instead of buried in one total.
 
 **Full-Funnel Visibility Build.** MailerLite, Calendly, Zapier, HubSpot and Sheets connected into one tracked funnel, from lead capture to closed deal and reporting.
 
